@@ -1,13 +1,16 @@
 # Gürkay Özkan
 
-I hold a BSc degree in Economics from Istanbul Technical University and am currently completing an MSc degree in Financial Engineering at Boğaziçi University. I have professional experience as a trader, and global markets analyst—specifically managing customer portfolios, trading global equities and fixed-income instruments, and authoring investment research reports. My research interests lie at the intersection of machine learning, quantitative finance, and financial markets microstructure.
+At the Intersection of Finance, Strategy & Technology
 
-## 🔬 Research
+Finance, to me, is a discipline of understanding value, navigating uncertainty, and making informed decisions in an increasingly complex world.
 
-**Perpetual Futures and Funding Rate Structure (work in progress)**
+I hold a BSc in Economics from Istanbul Technical University and an MSc in Financial Engineering from Boğaziçi University. My professional background in global capital markets includes portfolio management, securities trading, fixed-income instruments, and investment research.
 
+My professional and intellectual interests extend across corporate finance, mergers and acquisitions, business valuation, and strategic financial advisory, complemented by a strong interest in quantitative methods, machine learning, and computational finance.
 
-Empirical study of BTCUSDT perpetual futures funding rates built on a 5-minute spot–futures panel.
+I am particularly interested in how financial theory, empirical evidence, and technological innovation can be combined to better understand businesses, assess investment opportunities, and support strategic transactions.
+
+This GitHub serves as a collection of my research, financial models, and computational explorations, reflecting a commitment to continuous learning and the practical application of financial theory.
 
 📫 Contact
 
