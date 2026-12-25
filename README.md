@@ -6,7 +6,7 @@ My professional and intellectual interests extend across corporate finance, merg
 
 I am particularly interested in how financial theory, empirical evidence, and technological innovation can be combined to better understand businesses, assess investment opportunities, and support strategic transactions.
 
-This GitHub serves as a collection of my research, financial models, and computational explorations, reflecting a commitment to continuous learning and the practical application of financial theory.
+This GitHub serves as a collection of my research, financial models, and computational explorations, reflecting a commitment to continuous learning and the practical application of my current interests.
 
 📫 Contact
 
